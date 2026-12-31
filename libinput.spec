@@ -10,7 +10,7 @@
 Summary:	Handles input devices for display servers
 Name:		libinput
 Version:	1.33.1
-Release:	1
+Release:	2
 License:	LGPLv2
 Group:		System/Libraries
 URL:		https://www.freedesktop.org/wiki/Software/libinput/
